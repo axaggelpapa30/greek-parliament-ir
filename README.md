@@ -75,7 +75,7 @@ greek-parliament-ir/
 Clone the repository, create a Python virtual environment, and install dependencies:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/axaggelpapa30/greek-parliament-ir.git
 cd greek-parliament-ir
 
 python -m venv .venv
